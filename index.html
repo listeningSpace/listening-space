@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Listening Space | Emotional Support Conversations</title>
+  <meta name="description" content="A calm, modern, and professional emotional support conversation service for women. Safe, ethical, and confidential." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #f6f8fc, #eef2f7);
+      color: #2e3440;
+      line-height: 1.7;
+    }
+
+    header {
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+    }
+
+    nav {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 24px;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      background: linear-gradient(135deg, #5f7cff, #8fb4ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    nav a {
+      margin-left: 26px;
+      text-decoration: none;
+      font-weight: 500;
+      color: #2e3440;
+      position: relative;
+    }
+
+    nav a::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: -6px;
+      left: 0;
+      background: #5f7cff;
+      transition: width 0.3s ease;
+    }
+
+    nav a:hover::after { width: 100%; }
+
+    .hero {
+      padding: 130px 20px 150px;
+      text-align: center;
+      background: radial-gradient(circle at top, #eaf0ff, #f7f9fc);
+    }
+
+    .hero h1 {
+      font-size: 3.4rem;
+      font-weight: 700;
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      max-width: 760px;
+      margin: auto;
+      font-size: 1.15rem;
+      color: #555;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 44px;
+      padding: 16px 40px;
+      background: linear-gradient(135deg, #5f7cff, #8fb4ff);
+      color: white;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 18px 40px rgba(95,124,255,0.35);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 26px 60px rgba(95,124,255,0.45);
+    }
+
+    section {
+      max-width: 1200px;
+      margin: auto;
+      padding: 100px 24px;
+    }
+
+    h2 {
+      font-size: 2.5rem;
+      margin-bottom: 22px;
+      text-align: center;
+    }
+
+    .section-sub {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 70px;
+      color: #555;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 44px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.8);
+      backdrop-filter: blur(10px);
+      border-radius: 26px;
+      padding: 44px 36px;
+      box-shadow: 0 28px 70px rgba(0,0,0,0.08);
+      transform: translateY(30px);
+      opacity: 0;
+      transition: all 0.6s ease;
+    }
+
+    .card.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    .card h3 {
+      margin-bottom: 14px;
+      font-size: 1.4rem;
+    }
+
+    .icon {
+      font-size: 2.4rem;
+      margin-bottom: 18px;
+    }
+
+    .trust {
+      background: linear-gradient(135deg, #5f7cff, #8fb4ff);
+      color: #fff;
+      border-radius: 28px;
+      padding: 60px 40px;
+      text-align: center;
+      box-shadow: 0 30px 80px rgba(95,124,255,0.4);
+    }
+
+    footer {
+      background: linear-gradient(135deg, #1f2430, #151922);
+      color: #cfd6ea;
+      text-align: center;
+      padding: 70px 20px;
+      margin-top: 80px;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.4rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo"><svg width="42" height="42" viewBox="0 0 100 100" style="vertical-align:middle;margin-right:10px"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6a85b6"/><stop offset="100%" stop-color="#9fb7e2"/></linearGradient></defs><circle cx="50" cy="50" r="46" fill="url(#g)"/><path d="M30 50c0-11 9-20 20-20s20 9 20 20" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><circle cx="50" cy="50" r="6" fill="#fff"/></svg><span style="font-weight:700;font-size:1.6rem;background:linear-gradient(135deg,#6a85b6,#9fb7e2);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Listening Space</span></div>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#ethics">Ethics</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Modern, Safe Conversations<br>When You Need to Be Heard</h1>
+  <p>Listening Space is a modern emotional support platform offering respectful, confidential conversations for women — designed with clear boundaries, professionalism, and care.</p>
+  <a href="#contact" class="btn">Request a Conversation</a>
+</section>
+
+<section id="story">
+  <h2>When Listening Matters</h2>
+  <p class="section-sub">Sometimes the mind feels heavy, thoughts remain unspoken, and emotions have nowhere to go. Listening Space exists for those moments — offering calm, respectful conversation without judgment or pressure.</p>
+  <div class="cards">
+    <div class="card">
+      <div class="icon">🌙</div>
+      <h3>Feeling Overwhelmed</h3>
+      <p>When stress, loneliness, or overthinking becomes difficult to manage alone, having a calm listener can bring relief.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🫶</div>
+      <h3>Need to Be Heard</h3>
+      <p>A space where your words are respected, your emotions acknowledged, and your experience taken seriously.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🧘</div>
+      <h3>Quiet Support</h3>
+      <p>No advice overload. No judgment. Just focused listening designed to help you feel lighter and more grounded.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>Why Listening Space</h2>
+  <p class="section-sub">In a world full of noise, we offer something simple yet powerful — calm, ethical, and judgment-free listening.</p>
+  <div class="cards">
+    <div class="card">
+      <div class="icon">🌿</div>
+      <h3>Safe & Respectful</h3>
+      <p>Clear boundaries, no romance, no physical meetings, and full respect for personal space.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🕊️</div>
+      <h3>Confidential</h3>
+      <p>Conversations are private, calm, and handled with care and discretion.</p>
+    </div>
+    <div class="card">
+      <div class="icon">💬</div>
+      <h3>Professional Listening</h3>
+      <p>Focused on understanding emotions, not judging or creating dependency.</p>
+    </div>
+  </div>
+</section>
+
+<section id="how-it-works">
+  <h2>How It Works</h2>
+  <p class="section-sub">A simple, transparent process designed for comfort, privacy, and control.</p>
+  <div class="cards">
+    <div class="card">
+      <div class="icon">📝</div>
+      <h3>Submit a Request</h3>
+      <p>Fill a short form with basic details. No personal exposure and no public contact information.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🔍</div>
+      <h3>Review & Response</h3>
+      <p>Your request is reviewed carefully to ensure safety, seriousness, and mutual comfort.</p>
+    </div>
+    <div class="card">
+      <div class="icon">💬</div>
+      <h3>Start the Conversation</h3>
+      <p>If approved, a respectful conversation is scheduled based on your preference.</p>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <p class="section-sub">Designed to help you feel heard, lighter, and emotionally supported — without pressure or expectations.</p>
+  <div class="cards">
+    <div class="card">
+      <div class="icon">📞</div>
+      <h3>Voice Conversations</h3>
+      <p>Calm, focused listening sessions that help you release thoughts, reduce mental pressure, and feel understood.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🎥</div>
+      <h3>Video Conversations</h3>
+      <p>A more personal option for those who feel comfortable with face-to-face conversation in a respectful setting.</p>
+    </div>
+    <div class="card">
+      <div class="icon">✨</div>
+      <h3>First-Time Introduction</h3>
+      <p>A short introductory session to understand the service, comfort level, and boundaries before continuing.</p>
+    </div>
+  </div>
+</section>
+
+<section class="trust">
+  <h2>Trust & Privacy First</h2>
+  <p style="max-width:760px;margin:20px auto 0;">Privacy-first approach. No data storage. No public contact details. No exposure. Every request is handled with discretion, respect, and ethical boundaries.</p>
+</section>
+
+<section id="ethics">
+  <h2>Ethics & Boundaries</h2>
+  <p class="section-sub">Your safety, dignity, and comfort are the foundation of this service.</p>
+  <div class="cards">
+    <div class="card"><p>❌ No romance, flirting, or sexual discussion</p></div>
+    <div class="card"><p>❌ No physical meetings</p></div>
+    <div class="card"><p>✅ Respectful language only</p></div>
+    <div class="card"><p>🔒 Confidential & ethical conversations</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Request a Conversation</h2>
+  <p class="section-sub">Please fill this short form. After submission, your request will be securely sent for review.</p>
+
+  <form id="requestForm" style="max-width:500px;margin:40px auto;background:rgba(255,255,255,0.8);padding:40px;border-radius:24px;box-shadow:0 25px 60px rgba(0,0,0,0.1);">
+    <!-- Honeypot field (spam protection) -->
+    <input type="text" id="website" name="website" style="display:none" tabindex="-1" autocomplete="off">
+
+    <label>Age</label>
+    <input type="number" id="age" required min="18" style="width:100%;padding:14px;margin:10px 0 20px;border-radius:12px;border:1px solid #ccc;">
+
+    <label>City</label>
+    <input type="text" id="city" required style="width:100%;padding:14px;margin:10px 0 20px;border-radius:12px;border:1px solid #ccc;">
+
+    <label>WhatsApp Number</label>
+    <input type="tel" id="phone" required placeholder="e.g. 03XXXXXXXXX" style="width:100%;padding:14px;margin:10px 0 20px;border-radius:12px;border:1px solid #ccc;">
+
+    <label style="display:flex;gap:10px;align-items:flex-start;margin:10px 0 20px;">
+      <input type="checkbox" id="consent" required style="margin-top:4px;">
+      <span>I confirm this request is serious and I agree to the code of conduct.</span>
+    </label>
+
+    <button type="submit" class="btn" style="width:100%;border:none;cursor:pointer;">Submit Request</button>
+
+    <p id="confirmation" style="display:none;margin-top:20px;color:#2e7d32;font-weight:500;text-align:center;">Thank you. Your request has been prepared. You will be redirected to WhatsApp to send it securely.</p>
+    <p id="rateLimit" style="display:none;margin-top:20px;color:#b71c1c;font-weight:500;text-align:center;">Please wait a few minutes before submitting another request.</p>
+  </form>
+</section>
+
+<script>
+  (function(){
+    var form = document.getElementById('requestForm');
+    var confirmMsg = document.getElementById('confirmation');
+    var rateMsg = document.getElementById('rateLimit');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      // Basic rate limiting (spam protection)
+      var last = localStorage.getItem('ls_last_submit');
+      var now = Date.now();
+      if (last && (now - parseInt(last,10)) < 5 * 60 * 1000) {
+        rateMsg.style.display = 'block';
+        return;
+      }
+
+      // Honeypot check
+      if (document.getElementById('website').value) {
+        return; // silently block bots
+      }
+
+      var age = document.getElementById('age').value;
+      var city = document.getElementById('city').value;
+      var phone = document.getElementById('phone').value;
+
+      confirmMsg.style.display = 'block';
+      rateMsg.style.display = 'none';
+
+      var message = `New Conversation Request:%0A%0AAge: ${age}%0ACity: ${city}%0AContact Number: ${phone}`;
+      var whatsappNumber = '+923205471741'; // REPLACE with your WhatsApp number (country code, no +)
+
+      localStorage.setItem('ls_last_submit', now.toString());
+
+      setTimeout(function(){
+        var url = `https://wa.me/${whatsappNumber}?text=${message}`;
+        window.open(url, '_blank');
+      }, 800);
+    });
+  })();
+</script>
+
+<footer>
+  <p>Listening Space © 2026 — Emotional Support Conversations</p>
+</footer>
+
+<script>
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, { threshold: 0.15 });
+
+  document.querySelectorAll('.card').forEach(card => {
+    observer.observe(card);
+  });
+</script>
+
+</body>
+</html>
